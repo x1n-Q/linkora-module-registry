@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T14:44:05.000Z",
+  "generatedAt": "2026-12-05T14:45:38.119Z",
   "modules": [
     {
       "id": "community.hot0ri.tailscale",
@@ -8,7 +8,7 @@
       "type": "extension",
       "packageName": "dev.hot0ri.linkora.extension.tailscale",
       "openAction": "dev.hot0ri.linkora.extension.tailscale.OPEN",
-      "iconUrl": "https://raw.githubusercontent.com/tailscale/tailscale/24683197c94887309978a6133512ac3fcdaedb56/client/systray/tailscale.png",
+      "iconUrl": "https://raw.githubusercontent.com/tailscale/tailscale/057cb155df4eb65c996debc5a1bb5ef5dbe77b1a/client/systray/tailscale.png",
       "publisher": "Hot0ri",
       "trust": "community",
       "version": "0.2.2",
