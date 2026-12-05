@@ -7,8 +7,8 @@
   "iconUrl": "https://raw.githubusercontent.com/tailscale/tailscale/057cb155df4eb65c996debc5a1bb5ef5dbe77b1a/client/systray/tailscale.png",
   "publisher": "Hot0ri",
   "trust": "community",
-  "version": "0.2.2",
-  "versionCode": 4,
+  "version": "0.2.4",
+  "versionCode": 6,
   "contractVersion": 2,
   "minSdk": 26,
   "architectures": ["arm64-v8a"],
@@ -20,10 +20,10 @@
   "published": true,
   "distribution": {
     "format": "apk",
-    "url": "https://github.com/Hot0ri/linkora-tailscale-extension/raw/release-v0.2.2-apk/linkora-tailscale-extension-v0.2.2.apk",
-    "sha256": "189cd32456552bfc083f26248e6802ac45b00e87788335e7e1ca2e766b70a4d4",
+    "url": "https://github.com/Hot0ri/linkora-tailscale-extension/raw/release-v0.2.4-apk/linkora-tailscale-extension-v0.2.4.apk",
+    "sha256": "0f919aba97fcd56c21d1454c81f8e0d4c00eef096052cfea9c4b81ebc3f2e5c8",
     "signerSha256": "f57f52e038d694a9a3c8a72bd157d5179fd638bb23f6d67e190b552ddf9556e6",
-    "sizeBytes": 24402405
+    "sizeBytes": 24422445
   },
   "source": {
     "repository": "https://github.com/Hot0ri/linkora-tailscale-extension",
