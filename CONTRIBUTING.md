@@ -16,3 +16,15 @@ application.
 After merge, the generated catalog is committed automatically. Linkora
 Marketplace fetches it on refresh and displays the module under Community.
 The app still shows a warning and does not grant capabilities automatically.
+
+### Module icon
+
+Add an optional `iconUrl` to the manifest when the module has its own logo:
+
+```json
+"iconUrl": "https://raw.githubusercontent.com/YOUR_ACCOUNT/YOUR_REPOSITORY/main/app/src/main/res/drawable/linkora_icon.png"
+```
+
+Use a stable HTTPS URL for a square PNG, JPEG, or WebP image. The Marketplace
+limits downloaded icons to 1 MiB and uses the standard runtime or extension
+icon if the image cannot be loaded.

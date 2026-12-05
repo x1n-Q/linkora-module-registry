@@ -4,6 +4,7 @@
   "type": "extension",
   "packageName": "dev.example.linkora.extension",
   "openAction": "dev.example.linkora.extension.OPEN",
+  "iconUrl": "https://raw.githubusercontent.com/YOUR_ACCOUNT/YOUR_REPOSITORY/main/app/src/main/res/drawable/linkora_icon.png",
   "publisher": "Example Developer",
   "trust": "community",
   "version": "1.0.0",

@@ -60,6 +60,12 @@ function validate(module, filename) {
   if (!/^https:\/\//.test(module.source.repository)) {
     throw new Error(`${filename}: source.repository must use HTTPS`);
   }
+  if (module.iconUrl !== undefined) {
+    if (typeof module.iconUrl !== "string" || module.iconUrl.length > 2048 ||
+        !/^https:\/\//.test(module.iconUrl)) {
+      throw new Error(`${filename}: iconUrl must be an HTTPS URL no longer than 2048 characters`);
+    }
+  }
   if (module.contributors !== undefined) {
     if (!Array.isArray(module.contributors) || module.contributors.length > 32) {
       throw new Error(`${filename}: contributors must be an array with at most 32 entries`);

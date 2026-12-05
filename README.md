@@ -19,6 +19,10 @@ publisher signing certificate, and Android `packageName` have been provided.
 Published entries may also declare an `openAction` so Linkora can launch the
 extension's own UI without hardcoding its package into Core. Source-only
 listings are discoverable in Marketplace but cannot be installed from the app.
+Listings may also declare an optional `iconUrl` pointing to a square PNG, JPEG,
+or WebP logo hosted over HTTPS. Linkora caches the image and falls back to a
+type icon if the URL is unavailable. Keep the image small and serve it from a
+stable URL in the module's source repository.
 
 Approval means catalog admission, not a security audit. Linkora still warns
 users before enabling Community modules and keeps the module's Android UID and

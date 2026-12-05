@@ -4,6 +4,7 @@
   "type": "extension",
   "packageName": "dev.hot0ri.linkora.extension.tailscale",
   "openAction": "dev.hot0ri.linkora.extension.tailscale.OPEN",
+  "iconUrl": "https://raw.githubusercontent.com/tailscale/tailscale/24683197c94887309978a6133512ac3fcdaedb56/client/systray/tailscale.png",
   "publisher": "Hot0ri",
   "trust": "community",
   "version": "0.2.2",
