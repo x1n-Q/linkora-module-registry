@@ -47,3 +47,14 @@ and requested capabilities before installation or use.
 
 The catalog is metadata only. It does not grant a module access to Linkora
 projects, credentials, or runtime processes.
+
+## Build your own module
+
+Read [Build a Linkora Extension or Runtime](DEVELOPING_MODULES.md) for the
+complete development path, including the Android service contracts, capability
+declarations, host-signer verification, icons, release hashes, testing, and
+Marketplace submission.
+
+Start from the maintained [Extension Starter](https://github.com/x1n-Q/linkora-extension-starter)
+or [Runtime Starter](https://github.com/x1n-Q/linkora-runtime-starter), then
+submit only the catalog manifest to this repository.

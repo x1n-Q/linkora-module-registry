@@ -4,6 +4,11 @@ The starter repositories are development templates. Submit the listing to
 this registry so Linkora Marketplace can update independently from the host
 application.
 
+For the full implementation guide, see
+[DEVELOPING_MODULES.md](DEVELOPING_MODULES.md). It covers the extension and
+runtime service boundaries, capability negotiation, storage, security,
+release signing, icon metadata, testing, and troubleshooting.
+
 1. Publish your source repository and a reproducible Android build workflow.
 2. Copy `catalog-entry.example.json` into `community/extensions/` or
    `community/runtimes/` and replace every sample identity.
