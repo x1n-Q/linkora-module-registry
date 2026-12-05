@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T14:45:56.000Z",
+  "generatedAt": "2026-12-05T16:32:42.000Z",
   "modules": [
     {
       "id": "community.hot0ri.tailscale",
@@ -54,6 +54,55 @@
           "id": "x1n-Q",
           "name": "Daniel Depoar",
           "profileUrl": "https://github.com/x1n-Q"
+        }
+      ]
+    },
+    {
+      "id": "community.nzvora.hooklab",
+      "name": "HookLab HTTP Inspector",
+      "type": "extension",
+      "packageName": "dev.nzvora.linkora.extension.hooklab",
+      "openAction": "dev.nzvora.linkora.extension.hooklab.OPEN",
+      "iconUrl": "https://raw.githubusercontent.com/NZ-vora/linkora-hooklab-extension/main/app/src/main/res/drawable-nodpi/linkora_icon.png",
+      "publisher": "NZ-vora",
+      "trust": "community",
+      "version": "0.1.1",
+      "versionCode": 2,
+      "contractVersion": 2,
+      "minSdk": 26,
+      "architectures": [
+        "arm64-v8a",
+        "armeabi-v7a",
+        "x86",
+        "x86_64"
+      ],
+      "capabilities": [
+        "http.inspect.capture.v1",
+        "webhook.replay.v1"
+      ],
+      "dependencies": [
+        "runtime.http.execute.v1"
+      ],
+      "summary": "Capture localhost HTTP requests, inspect webhooks, and replay API calls",
+      "description": "Community HTTP capture proxy, standalone webhook sink (/_hook/*), JSON/headers inspector, and API replay workbench for Linkora projects. Runs in its own isolated APK sandbox, enforces per-install localhost proxy token auth (X-HookLab-Token or ?token=) by default, and scrubs sensitive headers/tokens before storing captures on disk. Requests INTERNET, ACCESS_NETWORK_STATE, WAKE_LOCK, FOREGROUND_SERVICE, FOREGROUND_SERVICE_SPECIAL_USE, and POST_NOTIFICATIONS for the user-started capture proxy foreground service.",
+      "featured": false,
+      "published": true,
+      "distribution": {
+        "format": "apk",
+        "url": "https://github.com/NZ-vora/linkora-hooklab-extension/releases/download/v0.1.1/linkora-hooklab-extension-v0.1.1.apk",
+        "sha256": "b30c9e9805513222e7ff54865482e53b1a1483c63d43d4e5bd5c69356c892e86",
+        "signerSha256": "2b1275a3bfa04ec6a8122d28de47ebfb37de47ac840412c6bd64a0d6beaecfbb",
+        "sizeBytes": 712706
+      },
+      "source": {
+        "repository": "https://github.com/NZ-vora/linkora-hooklab-extension",
+        "license": "MIT"
+      },
+      "contributors": [
+        {
+          "id": "NZ-vora",
+          "name": "NZ-vora",
+          "profileUrl": "https://github.com/NZ-vora"
         }
       ]
     }
