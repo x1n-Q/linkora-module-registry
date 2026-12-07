@@ -1,0 +1,29 @@
+{
+  "id": "community.linkora.postgresql-qa",
+  "name": "PostgreSQL Runtime (QA)",
+  "type": "runtime",
+  "packageName": "top.linkora.runtime.postgresql",
+  "openAction": "top.linkora.runtime.postgresql.OPEN",
+  "publisher": "x1n-Q",
+  "version": "18.7-1807001",
+  "versionCode": 1807001,
+  "contractVersion": 2,
+  "minSdk": 26,
+  "architectures": ["arm64-v8a"],
+  "capabilities": ["database.postgresql", "runtime.status", "runtime.control"],
+  "summary": "Unstable PostgreSQL 18.7 independent Binder runtime QA candidate.",
+  "description": "UNSTABLE COMMUNITY QA BUILD. Independent Binder runtime module using the current v2 runtime contract. Native compilation, APK integrity checks, and nine host regressions passed; Android discovery and execution are untested for this APK. Debug-signed, ARM64/API 26+. Use disposable projects and databases only; not production supported.",
+  "featured": false,
+  "published": true,
+  "distribution": {
+    "format": "apk",
+    "url": "https://github.com/x1n-Q/linkora-android/releases/download/runtimes-qa-2026.12.07/linkora-runtime-postgresql-18.7-arm64-v8a-qa.apk",
+    "sha256": "604e7753a2d1596ad7409d5ff71b26be0888f5c1423208a019a9cb18ec24e7f1",
+    "signerSha256": "a892cfeaaf6c5e2cdf1f80d4d522af3364fb23985d5bf456400ad9aa1a2c8ea2",
+    "sizeBytes": 14618106
+  },
+  "source": {
+    "repository": "https://github.com/x1n-Q/linkora-android/tree/codex/runtime-qa-2026-12-07/runtime-postgresql",
+    "license": "PostgreSQL License"
+  }
+}

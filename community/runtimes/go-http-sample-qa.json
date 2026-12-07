@@ -1,0 +1,28 @@
+{
+  "id": "community.linkora.go-http-sample-qa",
+  "name": "Go HTTP Runtime Sample (QA)",
+  "type": "runtime",
+  "packageName": "top.linkora.runtime.go",
+  "publisher": "x1n-Q",
+  "version": "1.27.4-100",
+  "versionCode": 100,
+  "contractVersion": 1,
+  "minSdk": 26,
+  "architectures": ["arm64-v8a"],
+  "capabilities": ["webserver.go-http-sample"],
+  "summary": "Unstable Go-based HTTP server sample; not a Go toolchain.",
+  "description": "UNSTABLE COMMUNITY QA BUILD. This code-free package is a fixed Go HTTP-server sample, not a Go compiler or general Go toolchain. Current Linkora Core does not yet register this runtime ID, so installing only tests Marketplace delivery and package identity; it will not run as a project runtime. Debug-signed, ARM64/API 26+. Android execution is untested for this APK.",
+  "featured": false,
+  "published": true,
+  "distribution": {
+    "format": "apk",
+    "url": "https://github.com/x1n-Q/linkora-android/releases/download/runtimes-qa-2026.12.07/linkora-runtime-go-http-sample-1.27.4-arm64-v8a-qa.apk",
+    "sha256": "a2529fc8a3b7170b11607b11ceeeefb9b67f865872909bf49383bb09367e1a7e",
+    "signerSha256": "a892cfeaaf6c5e2cdf1f80d4d522af3364fb23985d5bf456400ad9aa1a2c8ea2",
+    "sizeBytes": 3740620
+  },
+  "source": {
+    "repository": "https://github.com/x1n-Q/linkora-android/tree/codex/runtime-qa-2026-12-07/runtime-go",
+    "license": "BSD-3-Clause"
+  }
+}
