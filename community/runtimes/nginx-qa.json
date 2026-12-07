@@ -1,0 +1,28 @@
+{
+  "id": "community.linkora.nginx-qa",
+  "name": "NGINX Runtime Pack (QA)",
+  "type": "runtime",
+  "packageName": "top.linkora.runtime.nginx",
+  "publisher": "x1n-Q",
+  "version": "1.30.8-1030008",
+  "versionCode": 1030008,
+  "contractVersion": 1,
+  "minSdk": 26,
+  "architectures": ["arm64-v8a"],
+  "capabilities": ["webserver.nginx"],
+  "summary": "Unstable NGINX 1.30.8 ARM64 package-delivery QA candidate.",
+  "description": "UNSTABLE COMMUNITY QA BUILD. NGINX is packaged as a code-free runtime pack. Current Linkora Core does not yet register this runtime ID, so installing this APK only tests Marketplace delivery and package identity; it will not run as a project runtime. Debug-signed, ARM64/API 26+. Use disposable data only. Android execution is untested for this APK.",
+  "featured": false,
+  "published": true,
+  "distribution": {
+    "format": "apk",
+    "url": "https://github.com/x1n-Q/linkora-android/releases/download/runtimes-qa-2026.12.07/linkora-runtime-nginx-1.30.8-arm64-v8a-qa.apk",
+    "sha256": "9fb16871ccbbcb5af5e5429c4dd14015627a09d2d93d608dfe3fb607e823aa6f",
+    "signerSha256": "a892cfeaaf6c5e2cdf1f80d4d522af3364fb23985d5bf456400ad9aa1a2c8ea2",
+    "sizeBytes": 329318
+  },
+  "source": {
+    "repository": "https://github.com/x1n-Q/linkora-android/tree/codex/runtime-qa-2026-12-07/runtime-nginx",
+    "license": "BSD-2-Clause"
+  }
+}
