@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T16:36:45.000Z",
+  "generatedAt": "2026-12-07T12:24:03.000Z",
   "modules": [
     {
       "id": "community.hot0ri.tailscale",
@@ -56,6 +56,267 @@
           "profileUrl": "https://github.com/x1n-Q"
         }
       ]
+    },
+    {
+      "id": "community.linkora.bun-preview",
+      "name": "Bun Runtime Pack (Source Preview)",
+      "type": "runtime",
+      "publisher": "x1n-Q",
+      "version": "1.4.5-1",
+      "versionCode": 1,
+      "contractVersion": 1,
+      "minSdk": 28,
+      "architectures": [
+        "arm64-v8a"
+      ],
+      "capabilities": [
+        "runtime.pack.bun"
+      ],
+      "summary": "Source preview only; no APK until LGPL relinking materials are complete.",
+      "description": "UNPUBLISHED SOURCE PREVIEW. The candidate APK is intentionally withheld because relinkable LGPL materials are incomplete. This entry cannot be installed. Deno has no built candidate and is not listed.",
+      "featured": false,
+      "published": false,
+      "source": {
+        "repository": "https://github.com/x1n-Q/linkora-android/tree/codex/runtime-qa-2026-12-07/runtime-bun"
+      },
+      "trust": "community"
+    },
+    {
+      "id": "community.linkora.go-http-sample-qa",
+      "name": "Go HTTP Runtime Sample (QA)",
+      "type": "runtime",
+      "packageName": "top.linkora.runtime.go",
+      "publisher": "x1n-Q",
+      "version": "1.27.4-100",
+      "versionCode": 100,
+      "contractVersion": 1,
+      "minSdk": 26,
+      "architectures": [
+        "arm64-v8a"
+      ],
+      "capabilities": [
+        "webserver.go-http-sample"
+      ],
+      "summary": "Unstable Go-based HTTP server sample; not a Go toolchain.",
+      "description": "UNSTABLE COMMUNITY QA BUILD. This code-free package is a fixed Go HTTP-server sample, not a Go compiler or general Go toolchain. Current Linkora Core does not yet register this runtime ID, so installing only tests Marketplace delivery and package identity; it will not run as a project runtime. Debug-signed, ARM64/API 26+. Android execution is untested for this APK.",
+      "featured": false,
+      "published": true,
+      "distribution": {
+        "format": "apk",
+        "url": "https://github.com/x1n-Q/linkora-android/releases/download/runtimes-qa-2026.12.07/linkora-runtime-go-http-sample-1.27.4-arm64-v8a-qa.apk",
+        "sha256": "a2529fc8a3b7170b11607b11ceeeefb9b67f865872909bf49383bb09367e1a7e",
+        "signerSha256": "a892cfeaaf6c5e2cdf1f80d4d522af3364fb23985d5bf456400ad9aa1a2c8ea2",
+        "sizeBytes": 3740620
+      },
+      "source": {
+        "repository": "https://github.com/x1n-Q/linkora-android/tree/codex/runtime-qa-2026-12-07/runtime-go",
+        "license": "BSD-3-Clause"
+      },
+      "trust": "community"
+    },
+    {
+      "id": "community.linkora.nginx-qa",
+      "name": "NGINX Runtime Pack (QA)",
+      "type": "runtime",
+      "packageName": "top.linkora.runtime.nginx",
+      "publisher": "x1n-Q",
+      "version": "1.30.8-1030008",
+      "versionCode": 1030008,
+      "contractVersion": 1,
+      "minSdk": 26,
+      "architectures": [
+        "arm64-v8a"
+      ],
+      "capabilities": [
+        "webserver.nginx"
+      ],
+      "summary": "Unstable NGINX 1.30.8 ARM64 package-delivery QA candidate.",
+      "description": "UNSTABLE COMMUNITY QA BUILD. NGINX is packaged as a code-free runtime pack. Current Linkora Core does not yet register this runtime ID, so installing this APK only tests Marketplace delivery and package identity; it will not run as a project runtime. Debug-signed, ARM64/API 26+. Use disposable data only. Android execution is untested for this APK.",
+      "featured": false,
+      "published": true,
+      "distribution": {
+        "format": "apk",
+        "url": "https://github.com/x1n-Q/linkora-android/releases/download/runtimes-qa-2026.12.07/linkora-runtime-nginx-1.30.8-arm64-v8a-qa.apk",
+        "sha256": "9fb16871ccbbcb5af5e5429c4dd14015627a09d2d93d608dfe3fb607e823aa6f",
+        "signerSha256": "a892cfeaaf6c5e2cdf1f80d4d522af3364fb23985d5bf456400ad9aa1a2c8ea2",
+        "sizeBytes": 329318
+      },
+      "source": {
+        "repository": "https://github.com/x1n-Q/linkora-android/tree/codex/runtime-qa-2026-12-07/runtime-nginx",
+        "license": "BSD-2-Clause"
+      },
+      "trust": "community"
+    },
+    {
+      "id": "community.linkora.openjdk-qa",
+      "name": "OpenJDK Runtime (QA)",
+      "type": "runtime",
+      "packageName": "top.linkora.runtime.openjdk",
+      "openAction": "top.linkora.runtime.openjdk.OPEN",
+      "publisher": "x1n-Q",
+      "version": "17.0.21.1-17002101",
+      "versionCode": 17002101,
+      "contractVersion": 2,
+      "minSdk": 26,
+      "architectures": [
+        "arm64-v8a"
+      ],
+      "capabilities": [
+        "java.jar.execution",
+        "runtime.status",
+        "runtime.control"
+      ],
+      "summary": "Unstable OpenJDK 17 independent Binder runtime QA candidate.",
+      "description": "UNSTABLE COMMUNITY QA BUILD. Independent Binder runtime module for user-selected Java JARs. Native image and APK integrity checks plus four host regressions passed; Android discovery and execution are untested for this APK. Debug-signed, ARM64/API 26+. Use disposable projects only; not production supported.",
+      "featured": false,
+      "published": true,
+      "distribution": {
+        "format": "apk",
+        "url": "https://github.com/x1n-Q/linkora-android/releases/download/runtimes-qa-2026.12.07/linkora-runtime-openjdk-17.0.21.1-arm64-v8a-qa.apk",
+        "sha256": "5a1ccdafecb8ff82684c129318f2f991679fe09eba193b45af4d7e125b105424",
+        "signerSha256": "a892cfeaaf6c5e2cdf1f80d4d522af3364fb23985d5bf456400ad9aa1a2c8ea2",
+        "sizeBytes": 49027101
+      },
+      "source": {
+        "repository": "https://github.com/x1n-Q/linkora-android/tree/codex/runtime-qa-2026-12-07/runtime-openjdk",
+        "license": "GPL-2.0-only WITH Classpath-exception-2.0 (runtime components retain their notices)"
+      },
+      "trust": "community"
+    },
+    {
+      "id": "community.linkora.postgresql-qa",
+      "name": "PostgreSQL Runtime (QA)",
+      "type": "runtime",
+      "packageName": "top.linkora.runtime.postgresql",
+      "openAction": "top.linkora.runtime.postgresql.OPEN",
+      "publisher": "x1n-Q",
+      "version": "18.7-1807001",
+      "versionCode": 1807001,
+      "contractVersion": 2,
+      "minSdk": 26,
+      "architectures": [
+        "arm64-v8a"
+      ],
+      "capabilities": [
+        "database.postgresql",
+        "runtime.status",
+        "runtime.control"
+      ],
+      "summary": "Unstable PostgreSQL 18.7 independent Binder runtime QA candidate.",
+      "description": "UNSTABLE COMMUNITY QA BUILD. Independent Binder runtime module using the current v2 runtime contract. Native compilation, APK integrity checks, and nine host regressions passed; Android discovery and execution are untested for this APK. Debug-signed, ARM64/API 26+. Use disposable projects and databases only; not production supported.",
+      "featured": false,
+      "published": true,
+      "distribution": {
+        "format": "apk",
+        "url": "https://github.com/x1n-Q/linkora-android/releases/download/runtimes-qa-2026.12.07/linkora-runtime-postgresql-18.7-arm64-v8a-qa.apk",
+        "sha256": "604e7753a2d1596ad7409d5ff71b26be0888f5c1423208a019a9cb18ec24e7f1",
+        "signerSha256": "a892cfeaaf6c5e2cdf1f80d4d522af3364fb23985d5bf456400ad9aa1a2c8ea2",
+        "sizeBytes": 14618106
+      },
+      "source": {
+        "repository": "https://github.com/x1n-Q/linkora-android/tree/codex/runtime-qa-2026-12-07/runtime-postgresql",
+        "license": "PostgreSQL License"
+      },
+      "trust": "community"
+    },
+    {
+      "id": "community.linkora.python-qa",
+      "name": "Python Runtime Pack (QA)",
+      "type": "runtime",
+      "packageName": "top.linkora.runtime.python",
+      "publisher": "x1n-Q",
+      "version": "3.14.10-1",
+      "versionCode": 1,
+      "contractVersion": 1,
+      "minSdk": 26,
+      "architectures": [
+        "arm64-v8a"
+      ],
+      "capabilities": [
+        "language.python.execution"
+      ],
+      "summary": "Unstable CPython 3.14.10 ARM64 package-delivery QA candidate.",
+      "description": "UNSTABLE COMMUNITY QA BUILD. Python is packaged as a code-free runtime pack. Current Linkora Core does not yet register this runtime ID, so installing this APK only tests Marketplace delivery and package identity; it will not run as a project runtime. Debug-signed, ARM64/API 26+. Use disposable data only. Android execution is untested for this APK.",
+      "featured": false,
+      "published": true,
+      "distribution": {
+        "format": "apk",
+        "url": "https://github.com/x1n-Q/linkora-android/releases/download/runtimes-qa-2026.12.07/linkora-runtime-python-3.14.10-arm64-v8a-qa.apk",
+        "sha256": "228d26e4e8f9be783711dbebb1dabb2f4c04ef633335bfc52ca8f4642da5d17e",
+        "signerSha256": "a892cfeaaf6c5e2cdf1f80d4d522af3364fb23985d5bf456400ad9aa1a2c8ea2",
+        "sizeBytes": 13016567
+      },
+      "source": {
+        "repository": "https://github.com/x1n-Q/linkora-android/tree/codex/runtime-qa-2026-12-07/runtime-python",
+        "license": "Python Software Foundation License"
+      },
+      "trust": "community"
+    },
+    {
+      "id": "community.linkora.sqlite-qa",
+      "name": "SQLite CLI Runtime (QA)",
+      "type": "runtime",
+      "packageName": "top.linkora.runtime.sqlite",
+      "publisher": "x1n-Q",
+      "version": "3.54.1-1",
+      "versionCode": 1,
+      "contractVersion": 1,
+      "minSdk": 26,
+      "architectures": [
+        "arm64-v8a"
+      ],
+      "capabilities": [
+        "database.sqlite"
+      ],
+      "summary": "Unstable SQLite 3.54.1 ARM64 package-delivery QA candidate.",
+      "description": "UNSTABLE COMMUNITY QA BUILD. SQLite is packaged as a code-free runtime pack. Current Linkora Core does not yet register this runtime ID, so installing this APK only tests Marketplace delivery and package identity; it will not run as a project runtime. Debug-signed, ARM64/API 26+. Use disposable data only. Android execution is untested for this APK.",
+      "featured": false,
+      "published": true,
+      "distribution": {
+        "format": "apk",
+        "url": "https://github.com/x1n-Q/linkora-android/releases/download/runtimes-qa-2026.12.07/linkora-runtime-sqlite-3.54.1-arm64-v8a-qa.apk",
+        "sha256": "2fad290811b1d2d5b42541e00249ac6dbebe6ee4af90469c0f6ef6c72efe7692",
+        "signerSha256": "a892cfeaaf6c5e2cdf1f80d4d522af3364fb23985d5bf456400ad9aa1a2c8ea2",
+        "sizeBytes": 1013528
+      },
+      "source": {
+        "repository": "https://github.com/x1n-Q/linkora-android/tree/codex/runtime-qa-2026-12-07/runtime-sqlite",
+        "license": "Public domain (SQLite)"
+      },
+      "trust": "community"
+    },
+    {
+      "id": "community.linkora.valkey-qa",
+      "name": "Valkey Runtime Pack (QA)",
+      "type": "runtime",
+      "packageName": "top.linkora.runtime.valkey",
+      "publisher": "x1n-Q",
+      "version": "9.2.1-90201",
+      "versionCode": 90201,
+      "contractVersion": 1,
+      "minSdk": 26,
+      "architectures": [
+        "arm64-v8a"
+      ],
+      "capabilities": [
+        "database.valkey"
+      ],
+      "summary": "Unstable Valkey 9.2.1 ARM64 package-delivery QA candidate.",
+      "description": "UNSTABLE COMMUNITY QA BUILD. Valkey is packaged as a code-free runtime pack. Current Linkora Core does not yet register this runtime ID, so installing this APK only tests Marketplace delivery and package identity; it will not run as a project runtime. Debug-signed, ARM64/API 26+. Use disposable data only. Android execution is untested for this APK.",
+      "featured": false,
+      "published": true,
+      "distribution": {
+        "format": "apk",
+        "url": "https://github.com/x1n-Q/linkora-android/releases/download/runtimes-qa-2026.12.07/linkora-runtime-valkey-9.2.1-arm64-v8a-qa.apk",
+        "sha256": "f748e7f7df5e59b9ad280d06046ae697ea7fd1297b7912203cd6101499568415",
+        "signerSha256": "a892cfeaaf6c5e2cdf1f80d4d522af3364fb23985d5bf456400ad9aa1a2c8ea2",
+        "sizeBytes": 1527065
+      },
+      "source": {
+        "repository": "https://github.com/x1n-Q/linkora-android/tree/codex/runtime-qa-2026-12-07/runtime-valkey",
+        "license": "BSD-3-Clause"
+      },
+      "trust": "community"
     },
     {
       "id": "community.nzvora.hooklab",
