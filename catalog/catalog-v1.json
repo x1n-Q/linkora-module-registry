@@ -1,7 +1,364 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T12:24:03.000Z",
+  "generatedAt": "2026-12-09T14:53:00.911Z",
   "modules": [
+    {
+      "id": "top.linkora.extension.pc-control",
+      "name": "Linkora Server Management",
+      "type": "extension",
+      "packageName": "top.linkora.extension.pccontrol",
+      "openAction": "linkora.internal.pc_control",
+      "publisher": "Linkora",
+      "version": "0.8.0",
+      "versionCode": 2,
+      "contractVersion": 1,
+      "minSdk": 26,
+      "architectures": [
+        "arm64-v8a",
+        "armeabi-v7a",
+        "x86_64"
+      ],
+      "capabilities": [
+        "pc.control.lan.v1",
+        "server.management"
+      ],
+      "dependencies": [],
+      "summary": "LAN web dashboard for managing Linkora from a PC browser",
+      "description": "Official Linkora Server Management extension. Enables the local-network browser control panel with HTTPS/pairing security for managing projects, runtimes, logs, processes, storage, network, and databases (SQLite, MariaDB, PostgreSQL, Valkey).",
+      "featured": true,
+      "published": true,
+      "distribution": {
+        "format": "apk",
+        "url": "https://github.com/x1n-Q/linkora-android/releases/download/v0.8.0/linkora-server-management-v0.8.0.apk",
+        "sha256": "968a20e807b4761a1c3bf3249a3f35933890eda2adbb7f2c000f9a33e617eb78",
+        "signerSha256": "30938a07ba42ca042033a78ac75f1730a5463d780e3d9a9119a762fa540c222d",
+        "sizeBytes": 138544
+      },
+      "source": {
+        "repository": "https://github.com/x1n-Q/linkora-android",
+        "license": "MIT"
+      },
+      "trust": "official"
+    },
+    {
+      "id": "top.linkora.runtime.connector",
+      "name": "Public Connector",
+      "type": "runtime",
+      "packageName": "top.linkora.runtime.connector",
+      "publisher": "Linkora",
+      "version": "2026.10.4",
+      "versionCode": 1,
+      "contractVersion": 1,
+      "minSdk": 26,
+      "architectures": [
+        "arm64-v8a"
+      ],
+      "capabilities": [
+        "tunnel.connect",
+        "public.publish"
+      ],
+      "dependencies": [],
+      "summary": "Public domain tunnel connector",
+      "description": "Official Linkora tunnel runtime for exposing local phone projects securely over a public hostname.",
+      "featured": false,
+      "published": true,
+      "distribution": {
+        "format": "apk",
+        "url": "https://github.com/x1n-Q/linkora-runtime-packs/releases/download/runtime-packs-v0.7.0/linkora-runtime-connector-arm64-v8a.apk",
+        "sha256": "80359dc282fefb43d0af7939663a15e5dfe06f42a6a455c3b818d5df09d3ee4a",
+        "signerSha256": "30938a07ba42ca042033a78ac75f1730a5463d780e3d9a9119a762fa540c222d",
+        "sizeBytes": 9715236
+      },
+      "source": {
+        "repository": "https://github.com/x1n-Q/linkora-runtime-packs",
+        "license": "Apache-2.0"
+      },
+      "trust": "official"
+    },
+    {
+      "id": "top.linkora.runtime.mariadb",
+      "name": "MariaDB",
+      "type": "runtime",
+      "publisher": "Linkora",
+      "version": "13.0.2",
+      "versionCode": 11,
+      "contractVersion": 1,
+      "minSdk": 26,
+      "architectures": [
+        "arm64-v8a"
+      ],
+      "capabilities": [
+        "database.mysql"
+      ],
+      "dependencies": [],
+      "summary": "Relational database runtime",
+      "description": "Provide a persistent MariaDB service for approved Linkora projects.",
+      "featured": true,
+      "published": true,
+      "distribution": {
+        "format": "apk",
+        "url": "https://github.com/x1n-Q/linkora-runtime-packs/releases/download/runtime-packs-v0.7.0/linkora-runtime-mariadb-arm64-v8a.apk",
+        "sha256": "362cc87faadf09d88409c02af084ca258688ede75a7236e1b0e688bb61d33071",
+        "signerSha256": "30938a07ba42ca042033a78ac75f1730a5463d780e3d9a9119a762fa540c222d",
+        "sizeBytes": 12343754
+      },
+      "source": {
+        "repository": "https://github.com/x1n-Q/linkora-runtime-packs",
+        "license": "GPL-2.0"
+      },
+      "packageName": "top.linkora.runtime.mariadb",
+      "trust": "official"
+    },
+    {
+      "id": "top.linkora.runtime.node",
+      "name": "Node.js",
+      "type": "runtime",
+      "publisher": "Linkora",
+      "version": "24.22.1",
+      "versionCode": 11,
+      "contractVersion": 1,
+      "minSdk": 26,
+      "architectures": [
+        "arm64-v8a"
+      ],
+      "capabilities": [
+        "javascript.execute",
+        "http.serve"
+      ],
+      "dependencies": [],
+      "summary": "JavaScript application runtime",
+      "description": "Run Node.js applications and package scripts directly on Android.",
+      "featured": true,
+      "published": true,
+      "distribution": {
+        "format": "apk",
+        "url": "https://github.com/x1n-Q/linkora-runtime-packs/releases/download/runtime-packs-v0.7.0/linkora-runtime-node-arm64-v8a.apk",
+        "sha256": "059abe5b775eac0ad71d15cbd3861c8bff79532f85a2e64be54a7455881f5321",
+        "signerSha256": "30938a07ba42ca042033a78ac75f1730a5463d780e3d9a9119a762fa540c222d",
+        "sizeBytes": 23367174
+      },
+      "source": {
+        "repository": "https://github.com/x1n-Q/linkora-runtime-packs",
+        "license": "MIT"
+      },
+      "packageName": "top.linkora.runtime.node",
+      "trust": "official"
+    },
+    {
+      "id": "top.linkora.runtime.openjdk",
+      "name": "OpenJDK 17",
+      "type": "runtime",
+      "packageName": "top.linkora.runtime.openjdk",
+      "openAction": "top.linkora.runtime.openjdk.OPEN",
+      "publisher": "Linkora",
+      "version": "17.0.21.1-17002101",
+      "versionCode": 17002101,
+      "contractVersion": 2,
+      "minSdk": 26,
+      "architectures": [
+        "arm64-v8a"
+      ],
+      "capabilities": [
+        "java.jar.execution",
+        "runtime.status",
+        "runtime.control"
+      ],
+      "dependencies": [],
+      "summary": "Java 17 JVM and JAR runtime",
+      "description": "Official Linkora OpenJDK 17 runtime installed as an independent v2 Binder module for executing Java JAR applications locally or from Server Management.",
+      "featured": true,
+      "published": true,
+      "distribution": {
+        "format": "apk",
+        "url": "https://github.com/x1n-Q/linkora-runtime-packs/releases/download/runtime-packs-v0.8.0/linkora-runtime-openjdk-arm64-v8a.apk",
+        "sha256": "de95f3da86c98f2bbac0726b1b36c7e4a93d77d96ed5293cf46584f874b5ee2c",
+        "signerSha256": "30938a07ba42ca042033a78ac75f1730a5463d780e3d9a9119a762fa540c222d",
+        "sizeBytes": 48743955
+      },
+      "source": {
+        "repository": "https://github.com/x1n-Q/linkora-runtime-packs",
+        "license": "GPL-2.0-with-classpath-exception"
+      },
+      "trust": "official"
+    },
+    {
+      "id": "top.linkora.runtime.php",
+      "name": "PHP",
+      "type": "runtime",
+      "publisher": "Linkora",
+      "version": "8.4.27",
+      "versionCode": 11,
+      "contractVersion": 1,
+      "minSdk": 26,
+      "architectures": [
+        "arm64-v8a"
+      ],
+      "capabilities": [
+        "php.execute",
+        "http.serve"
+      ],
+      "dependencies": [],
+      "summary": "Web application runtime",
+      "description": "Run PHP applications, websites, and backend services directly on Android.",
+      "featured": true,
+      "published": true,
+      "distribution": {
+        "format": "apk",
+        "url": "https://github.com/x1n-Q/linkora-runtime-packs/releases/download/runtime-packs-v0.7.0/linkora-runtime-php-arm64-v8a.apk",
+        "sha256": "16954b75e4e5bdbf59cf278f52f15b3c05caddeb4fb3249509ca8574aa13405e",
+        "signerSha256": "30938a07ba42ca042033a78ac75f1730a5463d780e3d9a9119a762fa540c222d",
+        "sizeBytes": 3912714
+      },
+      "source": {
+        "repository": "https://github.com/x1n-Q/linkora-runtime-packs",
+        "license": "PHP-3.01"
+      },
+      "packageName": "top.linkora.runtime.php",
+      "trust": "official"
+    },
+    {
+      "id": "top.linkora.runtime.postgresql",
+      "name": "PostgreSQL 18",
+      "type": "runtime",
+      "packageName": "top.linkora.runtime.postgresql",
+      "openAction": "top.linkora.runtime.postgresql.OPEN",
+      "publisher": "Linkora",
+      "version": "18.7-1807001",
+      "versionCode": 1807001,
+      "contractVersion": 2,
+      "minSdk": 26,
+      "architectures": [
+        "arm64-v8a"
+      ],
+      "capabilities": [
+        "database.postgresql",
+        "runtime.status",
+        "runtime.control"
+      ],
+      "dependencies": [],
+      "summary": "PostgreSQL 18 relational SQL server",
+      "description": "Official Linkora PostgreSQL 18 server installed as an independent v2 Binder module with loopback TCP, private persistent storage, interactive SQL console, and Server Management browsing.",
+      "featured": true,
+      "published": true,
+      "distribution": {
+        "format": "apk",
+        "url": "https://github.com/x1n-Q/linkora-runtime-packs/releases/download/runtime-packs-v0.8.0/linkora-runtime-postgresql-arm64-v8a.apk",
+        "sha256": "aca9c3b14276aae537804e204b2721213dd668388b5c65ab4cdd52ac4739b932",
+        "signerSha256": "30938a07ba42ca042033a78ac75f1730a5463d780e3d9a9119a762fa540c222d",
+        "sizeBytes": 10325304
+      },
+      "source": {
+        "repository": "https://github.com/x1n-Q/linkora-runtime-packs",
+        "license": "PostgreSQL"
+      },
+      "trust": "official"
+    },
+    {
+      "id": "top.linkora.runtime.python",
+      "name": "Python",
+      "type": "runtime",
+      "packageName": "top.linkora.runtime.python",
+      "openAction": "top.linkora.runtime.python.OPEN",
+      "publisher": "Linkora",
+      "version": "3.14.10-2",
+      "versionCode": 2,
+      "contractVersion": 2,
+      "minSdk": 26,
+      "architectures": [
+        "arm64-v8a"
+      ],
+      "capabilities": [
+        "python.script.execution",
+        "runtime.status",
+        "runtime.control"
+      ],
+      "dependencies": [],
+      "summary": "Python scripting runtime",
+      "description": "Official Linkora CPython 3.14 runtime installed as an independent v2 Binder module with local script runner, CLI arguments, and remote Server Management support.",
+      "featured": true,
+      "published": true,
+      "distribution": {
+        "format": "apk",
+        "url": "https://github.com/x1n-Q/linkora-runtime-packs/releases/download/runtime-packs-v0.8.0/linkora-runtime-python-arm64-v8a.apk",
+        "sha256": "288715e135115657eeb56f8921ed13a302eb65bf012b72d9a0272c2aa8fb3f57",
+        "signerSha256": "30938a07ba42ca042033a78ac75f1730a5463d780e3d9a9119a762fa540c222d",
+        "sizeBytes": 12908193
+      },
+      "source": {
+        "repository": "https://github.com/x1n-Q/linkora-runtime-packs",
+        "license": "PSF-2.0"
+      },
+      "trust": "official"
+    },
+    {
+      "id": "top.linkora.runtime.sqlite",
+      "name": "SQLite",
+      "type": "runtime",
+      "publisher": "Linkora",
+      "version": "3.54.1",
+      "versionCode": 1,
+      "contractVersion": 1,
+      "minSdk": 26,
+      "architectures": [
+        "arm64-v8a"
+      ],
+      "capabilities": [
+        "database.sqlite"
+      ],
+      "dependencies": [],
+      "summary": "SQLite database runtime",
+      "description": "Official Linkora SQLite runtime for project-scoped .db/.sqlite files, SQL queries, imports, and verified backups.",
+      "featured": true,
+      "published": true,
+      "distribution": {
+        "format": "apk",
+        "url": "https://github.com/x1n-Q/linkora-runtime-packs/releases/download/runtime-packs-v0.7.1/linkora-runtime-sqlite-arm64-v8a.apk",
+        "sha256": "57bdbf512fb3554d69fab6afe9f570e854c7d4441553cee234ce7be3f9a98c85",
+        "signerSha256": "30938a07ba42ca042033a78ac75f1730a5463d780e3d9a9119a762fa540c222d",
+        "sizeBytes": 932409
+      },
+      "source": {
+        "repository": "https://github.com/x1n-Q/linkora-runtime-packs",
+        "license": "blessing-of-the-public-domain"
+      },
+      "packageName": "top.linkora.runtime.sqlite",
+      "trust": "official"
+    },
+    {
+      "id": "top.linkora.runtime.valkey",
+      "name": "Valkey",
+      "type": "runtime",
+      "packageName": "top.linkora.runtime.valkey",
+      "publisher": "Linkora",
+      "version": "9.2.1",
+      "versionCode": 90201,
+      "contractVersion": 1,
+      "minSdk": 26,
+      "architectures": [
+        "arm64-v8a"
+      ],
+      "capabilities": [
+        "cache.valkey",
+        "kv.redis"
+      ],
+      "dependencies": [],
+      "summary": "Redis-compatible in-memory key-value server",
+      "description": "Official Linkora Valkey 9.2.1 key-value cache and datastore running on loopback 127.0.0.1:6379 with password authentication, key explorer, TTL support, and RESP2 console.",
+      "featured": true,
+      "published": true,
+      "distribution": {
+        "format": "apk",
+        "url": "https://github.com/x1n-Q/linkora-runtime-packs/releases/download/runtime-packs-v0.8.0/linkora-runtime-valkey-arm64-v8a.apk",
+        "sha256": "ae9ec8d3a0684ad5948cbcaf8e8499bf28b05ded224598dd6c992deeeab4c578",
+        "signerSha256": "30938a07ba42ca042033a78ac75f1730a5463d780e3d9a9119a762fa540c222d",
+        "sizeBytes": 1388566
+      },
+      "source": {
+        "repository": "https://github.com/x1n-Q/linkora-runtime-packs",
+        "license": "BSD-3-Clause"
+      },
+      "trust": "official"
+    },
     {
       "id": "community.hot0ri.tailscale",
       "name": "Linkora Tailscale Extension",
@@ -144,177 +501,6 @@
       "source": {
         "repository": "https://github.com/x1n-Q/linkora-android/tree/codex/runtime-qa-2026-12-07/runtime-nginx",
         "license": "BSD-2-Clause"
-      },
-      "trust": "community"
-    },
-    {
-      "id": "community.linkora.openjdk-qa",
-      "name": "OpenJDK Runtime (QA)",
-      "type": "runtime",
-      "packageName": "top.linkora.runtime.openjdk",
-      "openAction": "top.linkora.runtime.openjdk.OPEN",
-      "publisher": "x1n-Q",
-      "version": "17.0.21.1-17002101",
-      "versionCode": 17002101,
-      "contractVersion": 2,
-      "minSdk": 26,
-      "architectures": [
-        "arm64-v8a"
-      ],
-      "capabilities": [
-        "java.jar.execution",
-        "runtime.status",
-        "runtime.control"
-      ],
-      "summary": "Unstable OpenJDK 17 independent Binder runtime QA candidate.",
-      "description": "UNSTABLE COMMUNITY QA BUILD. Independent Binder runtime module for user-selected Java JARs. Native image and APK integrity checks plus four host regressions passed; Android discovery and execution are untested for this APK. Debug-signed, ARM64/API 26+. Use disposable projects only; not production supported.",
-      "featured": false,
-      "published": true,
-      "distribution": {
-        "format": "apk",
-        "url": "https://github.com/x1n-Q/linkora-android/releases/download/runtimes-qa-2026.12.07/linkora-runtime-openjdk-17.0.21.1-arm64-v8a-qa.apk",
-        "sha256": "5a1ccdafecb8ff82684c129318f2f991679fe09eba193b45af4d7e125b105424",
-        "signerSha256": "a892cfeaaf6c5e2cdf1f80d4d522af3364fb23985d5bf456400ad9aa1a2c8ea2",
-        "sizeBytes": 49027101
-      },
-      "source": {
-        "repository": "https://github.com/x1n-Q/linkora-android/tree/codex/runtime-qa-2026-12-07/runtime-openjdk",
-        "license": "GPL-2.0-only WITH Classpath-exception-2.0 (runtime components retain their notices)"
-      },
-      "trust": "community"
-    },
-    {
-      "id": "community.linkora.postgresql-qa",
-      "name": "PostgreSQL Runtime (QA)",
-      "type": "runtime",
-      "packageName": "top.linkora.runtime.postgresql",
-      "openAction": "top.linkora.runtime.postgresql.OPEN",
-      "publisher": "x1n-Q",
-      "version": "18.7-1807001",
-      "versionCode": 1807001,
-      "contractVersion": 2,
-      "minSdk": 26,
-      "architectures": [
-        "arm64-v8a"
-      ],
-      "capabilities": [
-        "database.postgresql",
-        "runtime.status",
-        "runtime.control"
-      ],
-      "summary": "Unstable PostgreSQL 18.7 independent Binder runtime QA candidate.",
-      "description": "UNSTABLE COMMUNITY QA BUILD. Independent Binder runtime module using the current v2 runtime contract. Native compilation, APK integrity checks, and nine host regressions passed; Android discovery and execution are untested for this APK. Debug-signed, ARM64/API 26+. Use disposable projects and databases only; not production supported.",
-      "featured": false,
-      "published": true,
-      "distribution": {
-        "format": "apk",
-        "url": "https://github.com/x1n-Q/linkora-android/releases/download/runtimes-qa-2026.12.07/linkora-runtime-postgresql-18.7-arm64-v8a-qa.apk",
-        "sha256": "604e7753a2d1596ad7409d5ff71b26be0888f5c1423208a019a9cb18ec24e7f1",
-        "signerSha256": "a892cfeaaf6c5e2cdf1f80d4d522af3364fb23985d5bf456400ad9aa1a2c8ea2",
-        "sizeBytes": 14618106
-      },
-      "source": {
-        "repository": "https://github.com/x1n-Q/linkora-android/tree/codex/runtime-qa-2026-12-07/runtime-postgresql",
-        "license": "PostgreSQL License"
-      },
-      "trust": "community"
-    },
-    {
-      "id": "community.linkora.python-qa",
-      "name": "Python Runtime Pack (QA)",
-      "type": "runtime",
-      "packageName": "top.linkora.runtime.python",
-      "publisher": "x1n-Q",
-      "version": "3.14.10-1",
-      "versionCode": 1,
-      "contractVersion": 1,
-      "minSdk": 26,
-      "architectures": [
-        "arm64-v8a"
-      ],
-      "capabilities": [
-        "language.python.execution"
-      ],
-      "summary": "Unstable CPython 3.14.10 ARM64 package-delivery QA candidate.",
-      "description": "UNSTABLE COMMUNITY QA BUILD. Python is packaged as a code-free runtime pack. Current Linkora Core does not yet register this runtime ID, so installing this APK only tests Marketplace delivery and package identity; it will not run as a project runtime. Debug-signed, ARM64/API 26+. Use disposable data only. Android execution is untested for this APK.",
-      "featured": false,
-      "published": true,
-      "distribution": {
-        "format": "apk",
-        "url": "https://github.com/x1n-Q/linkora-android/releases/download/runtimes-qa-2026.12.07/linkora-runtime-python-3.14.10-arm64-v8a-qa.apk",
-        "sha256": "228d26e4e8f9be783711dbebb1dabb2f4c04ef633335bfc52ca8f4642da5d17e",
-        "signerSha256": "a892cfeaaf6c5e2cdf1f80d4d522af3364fb23985d5bf456400ad9aa1a2c8ea2",
-        "sizeBytes": 13016567
-      },
-      "source": {
-        "repository": "https://github.com/x1n-Q/linkora-android/tree/codex/runtime-qa-2026-12-07/runtime-python",
-        "license": "Python Software Foundation License"
-      },
-      "trust": "community"
-    },
-    {
-      "id": "community.linkora.sqlite-qa",
-      "name": "SQLite CLI Runtime (QA)",
-      "type": "runtime",
-      "packageName": "top.linkora.runtime.sqlite",
-      "publisher": "x1n-Q",
-      "version": "3.54.1-1",
-      "versionCode": 1,
-      "contractVersion": 1,
-      "minSdk": 26,
-      "architectures": [
-        "arm64-v8a"
-      ],
-      "capabilities": [
-        "database.sqlite"
-      ],
-      "summary": "Unstable SQLite 3.54.1 ARM64 package-delivery QA candidate.",
-      "description": "UNSTABLE COMMUNITY QA BUILD. SQLite is packaged as a code-free runtime pack. Current Linkora Core does not yet register this runtime ID, so installing this APK only tests Marketplace delivery and package identity; it will not run as a project runtime. Debug-signed, ARM64/API 26+. Use disposable data only. Android execution is untested for this APK.",
-      "featured": false,
-      "published": true,
-      "distribution": {
-        "format": "apk",
-        "url": "https://github.com/x1n-Q/linkora-android/releases/download/runtimes-qa-2026.12.07/linkora-runtime-sqlite-3.54.1-arm64-v8a-qa.apk",
-        "sha256": "2fad290811b1d2d5b42541e00249ac6dbebe6ee4af90469c0f6ef6c72efe7692",
-        "signerSha256": "a892cfeaaf6c5e2cdf1f80d4d522af3364fb23985d5bf456400ad9aa1a2c8ea2",
-        "sizeBytes": 1013528
-      },
-      "source": {
-        "repository": "https://github.com/x1n-Q/linkora-android/tree/codex/runtime-qa-2026-12-07/runtime-sqlite",
-        "license": "Public domain (SQLite)"
-      },
-      "trust": "community"
-    },
-    {
-      "id": "community.linkora.valkey-qa",
-      "name": "Valkey Runtime Pack (QA)",
-      "type": "runtime",
-      "packageName": "top.linkora.runtime.valkey",
-      "publisher": "x1n-Q",
-      "version": "9.2.1-90201",
-      "versionCode": 90201,
-      "contractVersion": 1,
-      "minSdk": 26,
-      "architectures": [
-        "arm64-v8a"
-      ],
-      "capabilities": [
-        "database.valkey"
-      ],
-      "summary": "Unstable Valkey 9.2.1 ARM64 package-delivery QA candidate.",
-      "description": "UNSTABLE COMMUNITY QA BUILD. Valkey is packaged as a code-free runtime pack. Current Linkora Core does not yet register this runtime ID, so installing this APK only tests Marketplace delivery and package identity; it will not run as a project runtime. Debug-signed, ARM64/API 26+. Use disposable data only. Android execution is untested for this APK.",
-      "featured": false,
-      "published": true,
-      "distribution": {
-        "format": "apk",
-        "url": "https://github.com/x1n-Q/linkora-android/releases/download/runtimes-qa-2026.12.07/linkora-runtime-valkey-9.2.1-arm64-v8a-qa.apk",
-        "sha256": "f748e7f7df5e59b9ad280d06046ae697ea7fd1297b7912203cd6101499568415",
-        "signerSha256": "a892cfeaaf6c5e2cdf1f80d4d522af3364fb23985d5bf456400ad9aa1a2c8ea2",
-        "sizeBytes": 1527065
-      },
-      "source": {
-        "repository": "https://github.com/x1n-Q/linkora-android/tree/codex/runtime-qa-2026-12-07/runtime-valkey",
-        "license": "BSD-3-Clause"
       },
       "trust": "community"
     },

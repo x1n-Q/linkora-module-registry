@@ -1,0 +1,34 @@
+{
+  "id": "top.linkora.runtime.node",
+  "name": "Node.js",
+  "type": "runtime",
+  "publisher": "Linkora",
+  "version": "24.22.1",
+  "versionCode": 11,
+  "contractVersion": 1,
+  "minSdk": 26,
+  "architectures": [
+    "arm64-v8a"
+  ],
+  "capabilities": [
+    "javascript.execute",
+    "http.serve"
+  ],
+  "dependencies": [],
+  "summary": "JavaScript application runtime",
+  "description": "Run Node.js applications and package scripts directly on Android.",
+  "featured": true,
+  "published": true,
+  "distribution": {
+    "format": "apk",
+    "url": "https://github.com/x1n-Q/linkora-runtime-packs/releases/download/runtime-packs-v0.7.0/linkora-runtime-node-arm64-v8a.apk",
+    "sha256": "059abe5b775eac0ad71d15cbd3861c8bff79532f85a2e64be54a7455881f5321",
+    "signerSha256": "30938a07ba42ca042033a78ac75f1730a5463d780e3d9a9119a762fa540c222d",
+    "sizeBytes": 23367174
+  },
+  "source": {
+    "repository": "https://github.com/x1n-Q/linkora-runtime-packs",
+    "license": "MIT"
+  },
+  "packageName": "top.linkora.runtime.node"
+}

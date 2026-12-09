@@ -1,0 +1,34 @@
+{
+  "id": "top.linkora.runtime.valkey",
+  "name": "Valkey",
+  "type": "runtime",
+  "packageName": "top.linkora.runtime.valkey",
+  "publisher": "Linkora",
+  "version": "9.2.1",
+  "versionCode": 90201,
+  "contractVersion": 1,
+  "minSdk": 26,
+  "architectures": [
+    "arm64-v8a"
+  ],
+  "capabilities": [
+    "cache.valkey",
+    "kv.redis"
+  ],
+  "dependencies": [],
+  "summary": "Redis-compatible in-memory key-value server",
+  "description": "Official Linkora Valkey 9.2.1 key-value cache and datastore running on loopback 127.0.0.1:6379 with password authentication, key explorer, TTL support, and RESP2 console.",
+  "featured": true,
+  "published": true,
+  "distribution": {
+    "format": "apk",
+    "url": "https://github.com/x1n-Q/linkora-runtime-packs/releases/download/runtime-packs-v0.8.0/linkora-runtime-valkey-arm64-v8a.apk",
+    "sha256": "ae9ec8d3a0684ad5948cbcaf8e8499bf28b05ded224598dd6c992deeeab4c578",
+    "signerSha256": "30938a07ba42ca042033a78ac75f1730a5463d780e3d9a9119a762fa540c222d",
+    "sizeBytes": 1388566
+  },
+  "source": {
+    "repository": "https://github.com/x1n-Q/linkora-runtime-packs",
+    "license": "BSD-3-Clause"
+  }
+}

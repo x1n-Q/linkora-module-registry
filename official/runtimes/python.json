@@ -1,0 +1,36 @@
+{
+  "id": "top.linkora.runtime.python",
+  "name": "Python",
+  "type": "runtime",
+  "packageName": "top.linkora.runtime.python",
+  "openAction": "top.linkora.runtime.python.OPEN",
+  "publisher": "Linkora",
+  "version": "3.14.10-2",
+  "versionCode": 2,
+  "contractVersion": 2,
+  "minSdk": 26,
+  "architectures": [
+    "arm64-v8a"
+  ],
+  "capabilities": [
+    "python.script.execution",
+    "runtime.status",
+    "runtime.control"
+  ],
+  "dependencies": [],
+  "summary": "Python scripting runtime",
+  "description": "Official Linkora CPython 3.14 runtime installed as an independent v2 Binder module with local script runner, CLI arguments, and remote Server Management support.",
+  "featured": true,
+  "published": true,
+  "distribution": {
+    "format": "apk",
+    "url": "https://github.com/x1n-Q/linkora-runtime-packs/releases/download/runtime-packs-v0.8.0/linkora-runtime-python-arm64-v8a.apk",
+    "sha256": "288715e135115657eeb56f8921ed13a302eb65bf012b72d9a0272c2aa8fb3f57",
+    "signerSha256": "30938a07ba42ca042033a78ac75f1730a5463d780e3d9a9119a762fa540c222d",
+    "sizeBytes": 12908193
+  },
+  "source": {
+    "repository": "https://github.com/x1n-Q/linkora-runtime-packs",
+    "license": "PSF-2.0"
+  }
+}

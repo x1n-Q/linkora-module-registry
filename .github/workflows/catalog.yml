@@ -3,11 +3,13 @@ name: Community catalog
 on:
   pull_request:
     paths:
+      - "official/**"
       - "community/**"
       - "scripts/build-catalog.mjs"
   push:
     branches: [main]
     paths:
+      - "official/**"
       - "community/**"
       - "scripts/build-catalog.mjs"
 

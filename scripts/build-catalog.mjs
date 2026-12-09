@@ -12,18 +12,28 @@ const idPattern = /^[a-z][a-z0-9]*(?:[.-][a-z0-9]+)+$/;
 const sha256Pattern = /^[a-f0-9]{64}$/;
 const modules = [];
 
-for (const directory of ["community/extensions", "community/runtimes"]) {
+const buckets = [
+  { directory: "official/extensions", trust: "official" },
+  { directory: "official/runtimes", trust: "official" },
+  { directory: "community/extensions", trust: "community" },
+  { directory: "community/runtimes", trust: "community" },
+];
+
+for (const { directory, trust } of buckets) {
   const absoluteDirectory = path.join(root, directory);
   if (!fs.existsSync(absoluteDirectory)) continue;
   for (const file of fs.readdirSync(absoluteDirectory).filter((name) => name.endsWith(".json"))) {
     const manifest = JSON.parse(fs.readFileSync(path.join(absoluteDirectory, file), "utf8"));
     validate(manifest, path.join(directory, file));
     // Trust is assigned by registry location, never by a submitted manifest.
-    modules.push({ ...manifest, trust: "community" });
+    modules.push({ ...manifest, trust });
   }
 }
 
-modules.sort((left, right) => left.id.localeCompare(right.id));
+modules.sort((left, right) => {
+  if (left.trust !== right.trust) return left.trust === "official" ? -1 : 1;
+  return left.id.localeCompare(right.id);
+});
 const sourceDate = Number(process.env.SOURCE_DATE_EPOCH);
 const generatedAt = Number.isFinite(sourceDate) && sourceDate > 0
   ? new Date(sourceDate * 1000).toISOString()

@@ -1,0 +1,34 @@
+{
+  "id": "top.linkora.runtime.connector",
+  "name": "Public Connector",
+  "type": "runtime",
+  "packageName": "top.linkora.runtime.connector",
+  "publisher": "Linkora",
+  "version": "2026.10.4",
+  "versionCode": 1,
+  "contractVersion": 1,
+  "minSdk": 26,
+  "architectures": [
+    "arm64-v8a"
+  ],
+  "capabilities": [
+    "tunnel.connect",
+    "public.publish"
+  ],
+  "dependencies": [],
+  "summary": "Public domain tunnel connector",
+  "description": "Official Linkora tunnel runtime for exposing local phone projects securely over a public hostname.",
+  "featured": false,
+  "published": true,
+  "distribution": {
+    "format": "apk",
+    "url": "https://github.com/x1n-Q/linkora-runtime-packs/releases/download/runtime-packs-v0.7.0/linkora-runtime-connector-arm64-v8a.apk",
+    "sha256": "80359dc282fefb43d0af7939663a15e5dfe06f42a6a455c3b818d5df09d3ee4a",
+    "signerSha256": "30938a07ba42ca042033a78ac75f1730a5463d780e3d9a9119a762fa540c222d",
+    "sizeBytes": 9715236
+  },
+  "source": {
+    "repository": "https://github.com/x1n-Q/linkora-runtime-packs",
+    "license": "Apache-2.0"
+  }
+}

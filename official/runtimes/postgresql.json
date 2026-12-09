@@ -1,0 +1,36 @@
+{
+  "id": "top.linkora.runtime.postgresql",
+  "name": "PostgreSQL 18",
+  "type": "runtime",
+  "packageName": "top.linkora.runtime.postgresql",
+  "openAction": "top.linkora.runtime.postgresql.OPEN",
+  "publisher": "Linkora",
+  "version": "18.7-1807001",
+  "versionCode": 1807001,
+  "contractVersion": 2,
+  "minSdk": 26,
+  "architectures": [
+    "arm64-v8a"
+  ],
+  "capabilities": [
+    "database.postgresql",
+    "runtime.status",
+    "runtime.control"
+  ],
+  "dependencies": [],
+  "summary": "PostgreSQL 18 relational SQL server",
+  "description": "Official Linkora PostgreSQL 18 server installed as an independent v2 Binder module with loopback TCP, private persistent storage, interactive SQL console, and Server Management browsing.",
+  "featured": true,
+  "published": true,
+  "distribution": {
+    "format": "apk",
+    "url": "https://github.com/x1n-Q/linkora-runtime-packs/releases/download/runtime-packs-v0.8.0/linkora-runtime-postgresql-arm64-v8a.apk",
+    "sha256": "aca9c3b14276aae537804e204b2721213dd668388b5c65ab4cdd52ac4739b932",
+    "signerSha256": "30938a07ba42ca042033a78ac75f1730a5463d780e3d9a9119a762fa540c222d",
+    "sizeBytes": 10325304
+  },
+  "source": {
+    "repository": "https://github.com/x1n-Q/linkora-runtime-packs",
+    "license": "PostgreSQL"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": "top.linkora.runtime.mariadb",
+  "name": "MariaDB",
+  "type": "runtime",
+  "publisher": "Linkora",
+  "version": "13.0.2",
+  "versionCode": 11,
+  "contractVersion": 1,
+  "minSdk": 26,
+  "architectures": [
+    "arm64-v8a"
+  ],
+  "capabilities": [
+    "database.mysql"
+  ],
+  "dependencies": [],
+  "summary": "Relational database runtime",
+  "description": "Provide a persistent MariaDB service for approved Linkora projects.",
+  "featured": true,
+  "published": true,
+  "distribution": {
+    "format": "apk",
+    "url": "https://github.com/x1n-Q/linkora-runtime-packs/releases/download/runtime-packs-v0.7.0/linkora-runtime-mariadb-arm64-v8a.apk",
+    "sha256": "362cc87faadf09d88409c02af084ca258688ede75a7236e1b0e688bb61d33071",
+    "signerSha256": "30938a07ba42ca042033a78ac75f1730a5463d780e3d9a9119a762fa540c222d",
+    "sizeBytes": 12343754
+  },
+  "source": {
+    "repository": "https://github.com/x1n-Q/linkora-runtime-packs",
+    "license": "GPL-2.0"
+  },
+  "packageName": "top.linkora.runtime.mariadb"
+}
