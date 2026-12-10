@@ -1,0 +1,35 @@
+{
+  "id": "official.bun",
+  "name": "Bun",
+  "type": "runtime",
+  "packageName": "top.linkora.runtime.bun.modular",
+  "publisher": "Linkora",
+  "version": "1.4.5",
+  "versionCode": 10405,
+  "contractVersion": 3,
+  "minSdk": 28,
+  "architectures": [
+    "arm64-v8a"
+  ],
+  "capabilities": [
+    "runtime.bun",
+    "http.server",
+    "typescript"
+  ],
+  "dependencies": [],
+  "summary": "Fast TypeScript & JavaScript runtime (Modular v3)",
+  "description": "Official Linkora Bun 1.4.5 Modular Runtime (v3) built on :runtime-sdk. Runs TypeScript and JavaScript HTTP servers on Android ARM64 with dynamic descriptor-driven settings, custom actions, live logs, and full PC Server Management support.",
+  "featured": true,
+  "published": true,
+  "distribution": {
+    "format": "apk",
+    "url": "https://github.com/x1n-Q/linkora-runtime-packs/releases/download/runtime-packs-v0.9.0/linkora-runtime-bun-arm64-v8a.apk",
+    "sha256": "79dc8365919ae83d801048fa276b9ac9996a1a5e7e47e12d090672b5b2b28e07",
+    "signerSha256": "30938a07ba42ca042033a78ac75f1730a5463d780e3d9a9119a762fa540c222d",
+    "sizeBytes": 51451293
+  },
+  "source": {
+    "repository": "https://github.com/x1n-Q/linkora-android",
+    "license": "MIT"
+  }
+}
