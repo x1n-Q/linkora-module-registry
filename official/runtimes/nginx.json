@@ -1,0 +1,35 @@
+{
+  "id": "top.linkora.runtime.nginx",
+  "name": "Nginx",
+  "type": "runtime",
+  "packageName": "top.linkora.runtime.nginx",
+  "publisher": "Linkora",
+  "trust": "official",
+  "version": "1.30.8",
+  "versionCode": 100,
+  "contractVersion": 1,
+  "minSdk": 26,
+  "architectures": [
+    "arm64-v8a"
+  ],
+  "capabilities": [
+    "proxy.http",
+    "web.static"
+  ],
+  "dependencies": [],
+  "summary": "Reverse proxy and static HTTP server",
+  "description": "Official Linkora Nginx 1.30.8 reverse proxy and static HTTP server with one-tap Reverse Proxy or Static Site modes, LAN toggle, nginx -t validation, custom nginx.conf editor, and Server Management controls.",
+  "featured": true,
+  "published": true,
+  "distribution": {
+    "format": "apk",
+    "url": "https://github.com/x1n-Q/linkora-runtime-packs/releases/download/runtime-packs-v0.8.1/linkora-runtime-nginx-arm64-v8a.apk",
+    "sha256": "07a197faa9692339c335ac2b6b86afa440cb5e19ebf66245bf0912fa69f2f7ba",
+    "signerSha256": "30938a07ba42ca042033a78ac75f1730a5463d780e3d9a9119a762fa540c222d",
+    "sizeBytes": 287567
+  },
+  "source": {
+    "repository": "https://github.com/x1n-Q/linkora-runtime-packs",
+    "license": "BSD-2-Clause"
+  }
+}
